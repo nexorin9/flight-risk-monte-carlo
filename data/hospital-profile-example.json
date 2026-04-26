@@ -1,0 +1,62 @@
+{
+  "_comment": "示例医院风险画像配置文件 - 供演练参考，实际使用时请根据本院实际情况修改",
+  "_dataSource": "综合示例数据",
+  "version": "1.0.0",
+  "hospitalId": "H001",
+  "hospitalName": "示例综合医院",
+  "hospitalType": "三级甲等",
+  "bedCount": 1200,
+  "deptRiskFactors": {
+    "心内科": 1.2,
+    "神经内科": 1.1,
+    "肿瘤科": 1.4,
+    "骨科": 1.0,
+    "妇产科": 0.9,
+    "儿科": 0.8,
+    "急诊科": 1.3,
+    "ICU": 1.5,
+    "呼吸科": 1.1,
+    "消化科": 1.0,
+    "普外科": 1.0,
+    "泌尿外科": 0.9,
+    "眼科": 0.7,
+    "耳鼻喉科": 0.7,
+    "皮肤科": 0.6,
+    "中医科": 1.2,
+    "康复科": 1.1,
+    "检验科": 1.3,
+    "影像科": 1.2,
+    "药剂科": 1.1,
+    "手术室": 1.4,
+    "介入科": 1.5,
+    "透析室": 1.6,
+    "麻醉科": 1.0
+  },
+  "historicalViolations": [
+    {
+      "vulnerabilityId": "V005",
+      "year": 2023,
+      "penaltyAmount": 35000
+    },
+    {
+      "vulnerabilityId": "V008",
+      "year": 2023,
+      "penaltyAmount": 52000
+    },
+    {
+      "vulnerabilityId": "V013",
+      "year": 2024,
+      "penaltyAmount": 28000
+    }
+  ],
+  "adjustmentFactors": {
+    "auditReadiness": 0.8,
+    "selfInspectionFrequency": "quarterly",
+    "complianceScore": 75
+  },
+  "_metadata": {
+    "purpose": "演示用配置文件，实际使用时应根据本院实际情况调整",
+    "riskFactorRange": "1.0 为基准，>1.0 表示高于平均风险，<1.0 表示低于平均风险",
+    "historicalViolationsHint": "可参考近3年本地医保局处罚记录填写"
+  }
+}

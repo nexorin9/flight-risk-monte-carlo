@@ -1,0 +1,40 @@
+{
+  "name": "flight-risk-monte-carlo",
+  "version": "1.0.0",
+  "description": "飞检漏洞蒙特卡洛风险排序模拟系统",
+  "type": "module",
+  "main": "dist/main.js",
+  "bin": {
+    "flight-risk": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npx tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build",
+    "api": "node --loader ts-node/esm src/api/server.ts",
+    "api:start": "npm run build && node dist/api/server.js"
+  },
+  "keywords": [
+    "monte-carlo",
+    "risk-assessment",
+    "medical-insurance",
+    "inspection",
+    "hospital"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chevrotain": "^11.0.0",
+    "commander": "^12.0.0",
+    "d3": "^7.8.5",
+    "fs-extra": "^11.2.0",
+    "html-pdf-node": "^1.0.8",
+    "yaml": "^2.8.3"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
